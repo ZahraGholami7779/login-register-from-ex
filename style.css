@@ -1,0 +1,270 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+
+    background:
+        radial-gradient(circle at 15% 20%, #a855f7, transparent 35%),
+        radial-gradient(circle at 85% 80%, #6366f1, transparent 35%),
+        linear-gradient(135deg, #240046, #5a189a, #3c096c);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+/* Login Card */
+
+.login-container {
+    width: 100%;
+    max-width: 420px;
+}
+
+.form {
+    width: 100%;
+    padding: 40px 35px;
+
+    background: rgba(255, 255, 255, 0.13);
+
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 25px;
+
+    box-shadow: 0 20px 60px rgba(20, 0, 40, 0.4);
+
+    text-align: center;
+    color: white;
+}
+
+/* Logo */
+
+.logo {
+    width: 65px;
+    height: 65px;
+
+    margin: 0 auto 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg, #c084fc, #6366f1);
+
+    border-radius: 20px;
+
+    box-shadow: 0 0 30px rgba(216, 180, 254, 0.5);
+}
+
+.logo span {
+    font-size: 35px;
+    color: white;
+}
+
+/* Title */
+
+.welcome {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    font-size: 12px;
+    color: #eadcff;
+    margin-bottom: 30px;
+}
+
+/* Input */
+
+.field {
+    display: flex;
+    align-items: center;
+
+    width: 100%;
+    height: 55px;
+
+    margin-bottom: 18px;
+    padding: 0 16px;
+
+    background: rgba(255, 255, 255, 0.12);
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+
+    transition: 0.3s;
+}
+
+.field:focus-within {
+    border-color: #e9d5ff;
+    background: rgba(255, 255, 255, 0.2);
+
+    box-shadow: 0 0 18px rgba(216, 180, 254, 0.3);
+}
+
+.input-icon {
+    color: #e9d5ff;
+    margin-right: 12px;
+    flex-shrink: 0;
+}
+
+.input-field {
+    width: 100%;
+    height: 100%;
+
+    background: transparent;
+    border: none;
+    outline: none;
+
+    color: white;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+.input-field::placeholder {
+    color: #e9d5ff;
+}
+
+/* Options */
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin: 20px 0 25px;
+    font-size: 11px;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    color: white;
+    cursor: pointer;
+}
+
+.remember input {
+    accent-color: #c084fc;
+    cursor: pointer;
+}
+
+.forgot {
+    color: #e9d5ff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.forgot:hover {
+    color: white;
+}
+
+/* Button */
+
+.login-btn {
+    width: 100%;
+    height: 52px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: linear-gradient(135deg, #c084fc, #818cf8);
+
+    color: white;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-btn span {
+    margin-left: 8px;
+    font-size: 18px;
+}
+
+.login-btn:hover {
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 25px rgba(192, 132, 252, 0.5);
+}
+
+.login-btn:active {
+    transform: scale(0.98);
+}
+
+/* Divider */
+
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    margin: 25px 0;
+
+    color: #eadcff;
+    font-size: 11px;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    flex: 1;
+
+    height: 1px;
+
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* Sign Up */
+
+.signup-text {
+    font-size: 12px;
+    color: #eadcff;
+}
+
+.signup-text a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.signup-text a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 18px;
+    }
+
+    .form {
+        padding: 35px 22px;
+    }
+
+    .welcome {
+        font-size: 24px;
+    }
+
+    .subtitle {
+        font-size: 11px;
+    }
+
+}
